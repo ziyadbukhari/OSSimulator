@@ -1,4 +1,4 @@
-# OS Simulator
+ OS Simulator
 
 A simple Java program for our Operating Systems course project.
 
@@ -8,7 +8,7 @@ It has three parts:
 2. **Memory Allocation**: First Fit, Best Fit, Worst Fit
 3. **Page Replacement**: FIFO, Optimal, LRU
 
-## How to run
+How to run
 
 You need Java installed. Then run:
 
@@ -17,7 +17,7 @@ javac OSSimulator.java
 java OSSimulator
 ```
 
-## How to use
+ How to use
 
 The program shows a menu. Type a number and press Enter, then answer the questions on the screen.
 
@@ -28,18 +28,18 @@ The program shows a menu. Type a number and press Enter, then answer the questio
 4. Exit
 ```
 
-- **CPU Scheduling:** enter the arrival time and burst time of each process. The program prints a table, a Gantt chart, and the averages.
-- **Memory Allocation:** enter the block sizes and process sizes. The program shows which block each process used.
-- **Page Replacement:** enter the frames and the pages. The program shows faults and hits for FIFO, Optimal, and LRU.
+ **CPU Scheduling:** enter the arrival time and burst time of each process. The program prints a table, a Gantt chart, and the averages.
+ **Memory Allocation:** enter the block sizes and process sizes. The program shows which block each process used.
+ **Page Replacement:** enter the frames and the pages. The program shows faults and hits for FIFO, Optimal, and LRU.
 
 If you type a wrong value (like a letter), the program asks again.
 
-## Limits
+ Limits
 
-- It shows only the final result, not step by step.
-- It does not count the time of context switches.
+ It shows only the final result, not step by step.
+ It does not count the time of context switches.
 
-## Team
+ Team
 
 Ziyad Bukhari, Mohammad Alzaher, Nawaf j Alzahrani, Hasan T. Alkhamees
 
