@@ -21,7 +21,7 @@ java OSSimulator
 
  How to use
 
-The program shows a menu. Type a number and press Enter, then answer the questions on the screen.
+The program shows a menu.press Enter the questions on the screen.
 
 ```
 1. CPU Scheduling
