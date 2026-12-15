@@ -2,6 +2,8 @@
 
 A simple Java program for our Operating Systems course project.
 
+the version submitted in the report it didn't include the GUI but this one do 
+
 It has three parts:
 
 1. **CPU Scheduling**: FCFS, SJF (non-preemptive), SJF (preemptive), Round Robin
